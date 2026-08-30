@@ -24,6 +24,7 @@ At documentation time:
 - Cloudflare permissions include Workers, Queues, D1, R2-related services, Containers, and Browser Run.
 - `jobcrazy.lengrowth.com` currently resolves through Cloudflare addresses.
 - Docker was not discoverable on the current shell `PATH`; verify Docker Desktop or the CI build environment before local container builds.
+- The first GitHub Actions run was accepted but neither validation job started because GitHub reported that the account is locked due to a billing issue. Resolve the GitHub account billing lock before relying on hosted CI/CD.
 
 These are observations, not configuration committed to the repository. Account IDs and user identifiers must not be baked into source files unless they are intentionally non-secret configuration; prefer deployment variables.
 
