@@ -1,0 +1,58 @@
+# Node & Frontend
+node_modules/
+.next/
+out/
+build/
+dist/
+.npm
+*.tsbuildinfo
+next-env.d.ts
+
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Environment & Credentials
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# Cloudflare local state
+.wrangler/
+.dev.vars
+
+# Private JobCrazy candidate and run data
+candidate.json
+PROFILE.md
+GOAL.md
+master_cv.md
+*.cv.pdf
+evidence/
+artifacts/
+screenshots/
+recordings/
+private/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

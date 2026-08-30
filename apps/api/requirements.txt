@@ -1,0 +1,22 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+pydantic[email]>=2.6.0
+motor>=3.3.2
+pymongo>=4.6.2
+boto3>=1.34.0
+python-dotenv>=1.0.1
+httpx>=0.27.0
+bson>=0.5.10
+aiohttp>=3.9.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+resend>=0.7.0
+python-multipart>=0.0.9
+# Phase 6: Search-based discovery
+google-search-results>=2.4.2
+playwright>=1.47.0
+# Phase 7: Resume upload + scheduling
+pdfplumber>=0.10.0
+apscheduler>=3.10.4

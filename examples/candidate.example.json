@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "candidate_id": "candidate_example",
+  "timezone": "Europe/Berlin",
+  "identity": {
+    "first_name": "Example",
+    "last_name": "Candidate",
+    "preferred_name": null,
+    "email": "candidate@example.invalid",
+    "phone": null,
+    "location": "Berlin, Germany",
+    "linkedin_url": null,
+    "portfolio_url": null
+  },
+  "work_authorization": {
+    "by_country": {}
+  },
+  "preferences": {
+    "minimum_salary": null,
+    "salary_currency": "EUR",
+    "salary_period": "year",
+    "remote_or_europe": true,
+    "relocation_allowed": false
+  },
+  "voluntary_disclosures": {
+    "gender": "DECLINE_TO_ANSWER",
+    "ethnicity": "DECLINE_TO_ANSWER",
+    "disability": "DECLINE_TO_ANSWER",
+    "veteran_status": "DECLINE_TO_ANSWER"
+  },
+  "custom_answers": [],
+  "facts": []
+}
